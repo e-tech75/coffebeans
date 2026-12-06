@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T22:46:57Z",
+  "generatedAt": "2026-12-06T11:06:43Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
-  "count": 167,
+  "count": 168,
   "beans": [
     {
       "sku": "100910",
@@ -392,7 +392,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 292
+      "kaffekReviewCount": 293
     },
     {
       "sku": "601004",
@@ -424,9 +424,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso",
       "strength": "Kraftig (5)",
-      "kaffekRating": 95,
+      "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 136
+      "kaffekReviewCount": 138
     },
     {
       "sku": "601006",
@@ -477,7 +477,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 136
+      "kaffekReviewCount": 138
     },
     {
       "sku": "601003",
@@ -1055,7 +1055,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 792
+      "kaffekReviewCount": 793
     },
     {
       "sku": "100807",
@@ -2622,6 +2622,23 @@
       "kaffekReviewCount": 23
     },
     {
+      "sku": "601027",
+      "gtin": "7310731101840",
+      "name": "Zoégas | Hazienda  - 450 g kaffebønner",
+      "brand": "Zoégas",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-zoegas-450g-hazienda-1201.webp",
+      "description": "Denne kaffen er den perfekte kaffen for de som ønsker høy kvalitet og bærekraft i ett.  Zoégas sin Hazienda-blanding er en økologisk kaffe som er KRAV-sertifisert. Det er også en del av Coffee By Women-initiativet som har som mål å ha minst 30% kvinnelige kaffebønder. Når du nyter denne kaffen, kan du være sikker på at du bidrar til en miljøvennlig fremtid innen kaffeproduksjon. I tillegg til å være bærekraftig, smaker denne kaffen deilig. Den er laget av Arabica-bønner dyrket i store høyder i Afrika og Sentral- og Sør-Amerika. Bønnene brennes for å få frem notene av plommer, modne bær og nøtter og gi kaffen sin unike karakter. Velbalansert og fyldig, denne blandingen er en perfekt måte å ta en pause i løpet av dagen eller unne gjestene dine en eksepsjonell kopp kaffe.  Zoégas har levert mørkbrent kaffe av høy kvalitet siden 1886. Målet deres er å gi folk et mer smakfullt liv gjennom sine nøye utformede kaffeblandinger.  Du kan nyte denne kaffen fra poser med 450 g bønner. Vi anbefaler å male bønnene rett før bruk og oppbevare kaffen i en lufttett beholder for å bevare smaken og friskheten.",
+      "priceNok": 115,
+      "url": "https://kaffek.no/hazienda-zoegas-kaffebonner.html",
+      "weightGrams": "450",
+      "beanType": "Økologiske, Fairtrade, Arabica",
+      "cupSize": null,
+      "strength": "Kraftig (8)",
+      "kaffekRating": 90,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 33
+    },
+    {
       "sku": "100630",
       "gtin": "7310731103226",
       "name": "Zoégas | Intenzo - 500g kaffebønner",
@@ -2704,7 +2721,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 234
+      "kaffekReviewCount": 235
     },
     {
       "sku": "605016",

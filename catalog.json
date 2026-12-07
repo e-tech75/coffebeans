@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:06:43Z",
+  "generatedAt": "2026-12-07T12:22:25Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
   "count": 168,
   "beans": [
@@ -324,7 +324,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 100,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 4
+      "kaffekReviewCount": 5
     },
     {
       "sku": "100385",
@@ -373,9 +373,9 @@
       "beanType": "Rainforest alliance",
       "cupSize": null,
       "strength": "Medium (3)",
-      "kaffekRating": 68,
+      "kaffekRating": 73,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 5
+      "kaffekReviewCount": 6
     },
     {
       "sku": "601000",
@@ -392,7 +392,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 293
+      "kaffekReviewCount": 297
     },
     {
       "sku": "601004",
@@ -426,7 +426,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 138
+      "kaffekReviewCount": 139
     },
     {
       "sku": "601006",
@@ -460,7 +460,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 138
+      "kaffekReviewCount": 139
     },
     {
       "sku": "601002",
@@ -477,7 +477,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 138
+      "kaffekReviewCount": 139
     },
     {
       "sku": "601003",
@@ -596,7 +596,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 119
+      "kaffekReviewCount": 120
     },
     {
       "sku": "102207",
@@ -613,7 +613,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 86,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 121
+      "kaffekReviewCount": 123
     },
     {
       "sku": "102206",
@@ -647,7 +647,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 133
+      "kaffekReviewCount": 134
     },
     {
       "sku": "100861",
@@ -902,7 +902,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 83,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 217
+      "kaffekReviewCount": 218
     },
     {
       "sku": "102024",
@@ -919,7 +919,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 90,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 295
+      "kaffekReviewCount": 296
     },
     {
       "sku": "100791",
@@ -1004,7 +1004,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 679
+      "kaffekReviewCount": 680
     },
     {
       "sku": "507001",
@@ -1021,7 +1021,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1235
+      "kaffekReviewCount": 1236
     },
     {
       "sku": "100806",
@@ -1036,9 +1036,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Medium (6)",
-      "kaffekRating": 87,
+      "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 56
+      "kaffekReviewCount": 59
     },
     {
       "sku": "507002",
@@ -1070,9 +1070,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso, Lungo",
       "strength": "Kraftig (8)",
-      "kaffekRating": 86,
+      "kaffekRating": 87,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 48
+      "kaffekReviewCount": 50
     },
     {
       "sku": "507003",
@@ -1089,7 +1089,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 968
+      "kaffekReviewCount": 970
     },
     {
       "sku": "100808",
@@ -1242,7 +1242,7 @@
       "strength": "Kraftig (10)",
       "kaffekRating": 98,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 11
+      "kaffekReviewCount": 12
     },
     {
       "sku": "100608",
@@ -1342,9 +1342,9 @@
       "beanType": "Koffeinfri, Arabica/Robusta",
       "cupSize": null,
       "strength": "Kraftig (9)",
-      "kaffekRating": 80,
+      "kaffekRating": 84,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 4
+      "kaffekReviewCount": 5
     },
     {
       "sku": "100087",
@@ -1616,7 +1616,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 467
+      "kaffekReviewCount": 468
     },
     {
       "sku": "500058",
@@ -1684,7 +1684,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 527
+      "kaffekReviewCount": 528
     },
     {
       "sku": "100414",
@@ -1718,7 +1718,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 98,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 57
+      "kaffekReviewCount": 58
     },
     {
       "sku": "500064",
@@ -1786,7 +1786,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1429
+      "kaffekReviewCount": 1430
     },
     {
       "sku": "500065",
@@ -1837,7 +1837,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 234
+      "kaffekReviewCount": 236
     },
     {
       "sku": "100728",
@@ -1852,9 +1852,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Meget kraftig (9)",
-      "kaffekRating": 80,
+      "kaffekRating": 87,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 2
+      "kaffekReviewCount": 3
     },
     {
       "sku": "100727",
@@ -1869,9 +1869,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Kraftig (8)",
-      "kaffekRating": 85,
+      "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 4
+      "kaffekReviewCount": 5
     },
     {
       "sku": "500007",
@@ -1903,9 +1903,9 @@
       "beanType": "Rainforest alliance, Arabica",
       "cupSize": null,
       "strength": "Medium (3)",
-      "kaffekRating": 80,
+      "kaffekRating": 90,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1
+      "kaffekReviewCount": 2
     },
     {
       "sku": "100856",
@@ -1956,7 +1956,7 @@
       "strength": "Mild (2)",
       "kaffekRating": 100,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1
+      "kaffekReviewCount": 2
     },
     {
       "sku": "100112",
@@ -2024,7 +2024,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 32
+      "kaffekReviewCount": 33
     },
     {
       "sku": "100115",
@@ -2347,7 +2347,7 @@
       "strength": "Meget kraftig (9)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 13
+      "kaffekReviewCount": 14
     },
     {
       "sku": "100794",
@@ -2534,7 +2534,7 @@
       "strength": "Meget kraftig (11)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 211
+      "kaffekReviewCount": 213
     },
     {
       "sku": "102263",
@@ -2551,7 +2551,7 @@
       "strength": "Medium (8)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 97
+      "kaffekReviewCount": 98
     },
     {
       "sku": "102264",
@@ -2713,7 +2713,7 @@
       "brand": "illy",
       "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-illy-250g-classico-1201.webp",
       "description": "Illy Classic Roast er en eksklusiv espressoblanding av hele bønner. Bønnene er medium brente, hvilket gir en rund espresso, med en karakteristisk smak og en lekker crema.Smaken er en deilig blanding av sødme og syrlighet. Den inneholder smaksnyanser som frukt og blomster, blandet med sjokolade, karamell og honning.Inneholder 100% Arabica-bønner fra en av verdens mest gjenkjente kaffemerke, illy - her er det snakk om espressokaffe av ypperste kvalitet!",
-      "priceNok": 105,
+      "priceNok": 79,
       "url": "https://kaffek.no/classico-kaffebonner-250-g-illy.html",
       "weightGrams": "250",
       "beanType": "Arabica",
@@ -2815,7 +2815,7 @@
       "brand": "illy",
       "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-illy-250g-intenso-1201.webp",
       "description": "Med Illy Espresso Dark får du en eksklusiv espressoblanding av hele Arabica-bønner.Den mørke ristningen av bønnene gir en mild bitterhet blandet med en karakteristisk smak og lekker kaffekrem. Du vil oppleve deilige smaksnyanser som frukt og sjokolade.Velegnet til brygging av espresso, mokka, filterkaffe, og stempelkaffe.",
-      "priceNok": 106,
+      "priceNok": 79,
       "url": "https://kaffek.no/intenso-kaffebonner-250-g-illy.html",
       "weightGrams": "250",
       "beanType": "Arabica",

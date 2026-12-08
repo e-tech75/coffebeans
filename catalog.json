@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T12:22:25Z",
+  "generatedAt": "2026-12-08T13:50:55Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
-  "count": 168,
+  "count": 165,
   "beans": [
     {
       "sku": "100910",
@@ -120,7 +120,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 38
+      "kaffekReviewCount": 39
     },
     {
       "sku": "100730",
@@ -392,7 +392,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 297
+      "kaffekReviewCount": 299
     },
     {
       "sku": "601004",
@@ -596,7 +596,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 120
+      "kaffekReviewCount": 121
     },
     {
       "sku": "102207",
@@ -664,7 +664,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 100,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 2
+      "kaffekReviewCount": 3
     },
     {
       "sku": "100864",
@@ -934,9 +934,9 @@
       "beanType": null,
       "cupSize": null,
       "strength": "Medium (5)",
-      "kaffekRating": 60,
+      "kaffekRating": 80,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1
+      "kaffekReviewCount": 2
     },
     {
       "sku": "100790",
@@ -1004,7 +1004,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 680
+      "kaffekReviewCount": 681
     },
     {
       "sku": "507001",
@@ -1038,7 +1038,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 59
+      "kaffekReviewCount": 61
     },
     {
       "sku": "507002",
@@ -1072,7 +1072,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 87,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 50
+      "kaffekReviewCount": 51
     },
     {
       "sku": "507003",
@@ -1123,7 +1123,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 89,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 61
+      "kaffekReviewCount": 62
     },
     {
       "sku": "507004",
@@ -1172,9 +1172,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Kraftig (9)",
-      "kaffekRating": 96,
+      "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 9
+      "kaffekReviewCount": 11
     },
     {
       "sku": "100617",
@@ -1206,9 +1206,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Kraftig (9)",
-      "kaffekRating": 93,
+      "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 12
+      "kaffekReviewCount": 13
     },
     {
       "sku": "100461",
@@ -1242,7 +1242,7 @@
       "strength": "Kraftig (10)",
       "kaffekRating": 98,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 12
+      "kaffekReviewCount": 13
     },
     {
       "sku": "100608",
@@ -1293,7 +1293,7 @@
       "strength": "Kraftig (11)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 15
+      "kaffekReviewCount": 16
     },
     {
       "sku": "100615",
@@ -1565,7 +1565,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 213
+      "kaffekReviewCount": 215
     },
     {
       "sku": "500022",
@@ -1614,9 +1614,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Kraftig (8)",
-      "kaffekRating": 94,
+      "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 468
+      "kaffekReviewCount": 470
     },
     {
       "sku": "500058",
@@ -1735,7 +1735,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 67
+      "kaffekReviewCount": 68
     },
     {
       "sku": "100544",
@@ -1852,9 +1852,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Meget kraftig (9)",
-      "kaffekRating": 87,
+      "kaffekRating": 85,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 3
+      "kaffekReviewCount": 4
     },
     {
       "sku": "100727",
@@ -1869,9 +1869,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Kraftig (8)",
-      "kaffekRating": 88,
+      "kaffekRating": 90,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 5
+      "kaffekReviewCount": 6
     },
     {
       "sku": "500007",
@@ -2345,9 +2345,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso",
       "strength": "Meget kraftig (9)",
-      "kaffekRating": 94,
+      "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 14
+      "kaffekReviewCount": 15
     },
     {
       "sku": "100794",
@@ -2364,7 +2364,7 @@
       "strength": "Kraftig (6)",
       "kaffekRating": 100,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 6
+      "kaffekReviewCount": 7
     },
     {
       "sku": "509007",
@@ -2449,7 +2449,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 409
+      "kaffekReviewCount": 410
     },
     {
       "sku": "509004",
@@ -2738,24 +2738,7 @@
       "strength": "Mild (4)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 44
-    },
-    {
-      "sku": "100253",
-      "gtin": "8003753181493",
-      "name": "illy | Costa Rica  - 250 g kaffebønner",
-      "brand": "illy",
-      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-illy-250g-costa-rica-1201.webp",
-      "description": "illy har skapt en deilig kaffe laget av kvalitetsbønner fra Costa Rica. Disse kaffebønnene, som er ekspertmessig brent takket være illy’s savoir-faire, gir en mild kaffe med herlige honningtoner. De er pakket i en metallboks for å bevare friskheten lenger, så hver gang du maler og brygger en kopp, vil du få en perfekt kaffeopplevelse. ",
-      "priceNok": 108,
-      "url": "https://kaffek.no/costa-rica-illy-kaffebonner.html",
-      "weightGrams": "250",
-      "beanType": "Single origin, Arabica",
-      "cupSize": null,
-      "strength": "Medium (4)",
-      "kaffekRating": 93,
-      "kaffekRatingBest": 100,
-      "kaffekReviewCount": 15
+      "kaffekReviewCount": 45
     },
     {
       "sku": "605013",
@@ -2792,23 +2775,6 @@
       "kaffekReviewCount": 51
     },
     {
-      "sku": "100063",
-      "gtin": "8003753167299",
-      "name": "illy | India - 250 g kaffebønner",
-      "brand": "illy",
-      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-illy-250g-india-1201.webp",
-      "description": "Oppdag disse deilige Arabica-bønnene fra India, utvalgt og brent av illy. Kaffeekspertene har brent bønnene perfekt for å avsløre deres noter av pepper og mørk sjokolade. Hver kopp med denne kaffen tilbyr et krydret resultat som er behagelig på ethvert tidspunkt av dagen. Skaff deg din boks med 250 g kaffebønner i dag.  ",
-      "priceNok": 85,
-      "url": "https://kaffek.no/illy-beans-india-250-gr.html",
-      "weightGrams": "250",
-      "beanType": "Single origin, Arabica",
-      "cupSize": null,
-      "strength": "Meget kraftig (9)",
-      "kaffekRating": 99,
-      "kaffekRatingBest": 100,
-      "kaffekReviewCount": 26
-    },
-    {
       "sku": "605008",
       "gtin": "8003753918198",
       "name": "illy | Intenso - 250 g kaffebønner",
@@ -2841,23 +2807,6 @@
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
       "kaffekReviewCount": 55
-    },
-    {
-      "sku": "100363",
-      "gtin": "8003753198897",
-      "name": "illy | Nicaragua - 250 g kaffebønner",
-      "brand": "illy",
-      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-illy-250g-nicaragua-1201.webp",
-      "description": "Lag en utsøkt kopp kaffe hjemme hos deg selv.   illy er kjent for sine høykvalitetsbønner og perfekte brenning. Denne boksen inneholder 250 gram bønner fra Nicaragua, hvor brenneprosessen fremhever delikate toner av tørket frukt som vil begeistre enhver kaffenyter.   Med Nicaragua-bønner fra illy kan du tilpasse kaffen etter din smak. Mal bønnene til ønsket grovhet og brygg med din foretrukne metode. Len deg tilbake og nyt! ",
-      "priceNok": 82,
-      "url": "https://kaffek.no/nicaragua-illy-kaffebonner.html",
-      "weightGrams": "250",
-      "beanType": "Single origin, Arabica",
-      "cupSize": null,
-      "strength": "Kraftig (6)",
-      "kaffekRating": 94,
-      "kaffekRatingBest": 100,
-      "kaffekReviewCount": 7
     }
   ]
 }

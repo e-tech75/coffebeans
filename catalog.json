@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T15:45:10Z",
+  "generatedAt": "2026-12-10T17:30:01Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
-  "count": 157,
+  "count": 170,
   "beans": [
     {
       "sku": "100910",
@@ -33,6 +33,23 @@
       "beanType": "Kaffe med smak",
       "cupSize": null,
       "strength": "Kraftig (8)",
+      "kaffekRating": null,
+      "kaffekRatingBest": null,
+      "kaffekReviewCount": null
+    },
+    {
+      "sku": "100911",
+      "gtin": "8006363076319",
+      "name": "Bialetti | Intenso - 1 kg kaffebønner",
+      "brand": "Bialetti",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-bialetti-1000g-intenso-1201.webp",
+      "description": "Bialetti Intenso: 100% Robusta-kaffebønner til en kraftig, fyldig kopp1 kg kaffebønnerKraftig intensitet (9/12)Smaksnoter av bitter kakaoMørkbrent, 100% RobustaBialetti Intenso er laget for deg som liker en sterk, intens kaffe. Bønnene består av 100% Robusta og er mørkbrent for å fremheve kraftige smaksnoter av bitter kakao og gi en fyldig kopp med rikelig crema. Med 1 kg hele kaffebønner kan du kverne dem ferske, slik at de passer til din foretrukne bryggemetode, enten du bruker en automatisk kaffemaskin eller annet bryggeutstyr.Bestill Bialetti Intenso kaffebønner, 1 kg, i dag.",
+      "priceNok": 239,
+      "url": "https://kaffek.no/intenso-bialetti-kaffebonner-1kg.html",
+      "weightGrams": "1000",
+      "beanType": "Robusta",
+      "cupSize": null,
+      "strength": "Kraftig (9)",
       "kaffekRating": null,
       "kaffekRatingBest": null,
       "kaffekReviewCount": null
@@ -169,9 +186,26 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Kraftig (8)",
-      "kaffekRating": 93,
+      "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 35
+      "kaffekReviewCount": 37
+    },
+    {
+      "sku": "100218",
+      "gtin": "8055176430122",
+      "name": "Caffè Borbone | Crema Classica - 500 g kaffebønner",
+      "brand": "Caffè Borbone",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-caffe-borbone-500g-crema-classica-1201.webp",
+      "description": "Brygg med din favorittmetode og oppdag denne blandingens intense aroma. Caffè Borbones Crema Classica er en fyldig, balansert og klassisk kaffeblanding av førsteklasses Arabica- og Robusta-bønner. I denne pakken på 500 g finner du en kaffe med deilige og søte noter.   ",
+      "priceNok": 88,
+      "url": "https://kaffek.no/crema-classica-500-kaffeboenner-caffe-borbone.html",
+      "weightGrams": "500",
+      "beanType": null,
+      "cupSize": null,
+      "strength": "Kraftig (8)",
+      "kaffekRating": 88,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 10
     },
     {
       "sku": "100214",
@@ -186,9 +220,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Kraftig (7)",
-      "kaffekRating": 94,
+      "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 54
+      "kaffekReviewCount": 55
     },
     {
       "sku": "100217",
@@ -215,7 +249,7 @@
       "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-caffe-borbone-1000g-espresso-intenso-1201.webp",
       "description": "Et kilogram med bønner som vil gi deg energien du trenger for dagen. Mal og brygg disse bønnene med din foretrukne metode og nyt en Robusta-blanding med karakter og en kremet tekstur.   ",
       "priceNok": 159,
-      "url": "https://kaffek.no/espresso-intenso-kaffeboenner-caffe-borbone.html",
+      "url": "https://kaffek.no/espresso-intenso-kaffeboenner-caffe-borbone-1kg.html",
       "weightGrams": "1000",
       "beanType": null,
       "cupSize": null,
@@ -375,7 +409,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 299
+      "kaffekReviewCount": 300
     },
     {
       "sku": "601004",
@@ -409,7 +443,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 139
+      "kaffekReviewCount": 140
     },
     {
       "sku": "601006",
@@ -443,7 +477,24 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 139
+      "kaffekReviewCount": 141
+    },
+    {
+      "sku": "601002",
+      "gtin": "8004399335783",
+      "name": "DeLonghi | Selezione Espresso - 1 kg kaffebønner",
+      "brand": "DeLonghi",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-delonghi-1000g-selezione-espresso-1201.webp",
+      "description": "Med italienske DeLonghi får du kaffe av topp kvalitet.Hvis du har lyst på espresso, cappuccino eller latte macchiato, bør du prøve Selezione Espresso. Her får du 1 kg. av middels stekte kaffebønner som inneholder 70% Arabica og 30% Robusta. Bønnene kommer fra Colombia, Brasil, Etiopia, India, Kongo og Java i Indonesia.Denne kaffen gir deg en aromatisk og søt smak av frisk frukt, med en ettersmak av nøtter og krydder. Når du velger hele bønner, kontrollerer du størrelsen når du kverner og dermed balansen mellom surhet og bitterhet.Lukten av nykvernet kaffe løfter også humøret, og vi anbefaler alltid at du maler kaffe i det øyeblikket du trenger den. ",
+      "priceNok": 218,
+      "url": "https://kaffek.no/selezione-espresso-1000-g-kaffebonner-delonghi.html",
+      "weightGrams": "1000",
+      "beanType": "Arabica/Robusta",
+      "cupSize": "Espresso",
+      "strength": "Kraftig (4)",
+      "kaffekRating": 94,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 140
     },
     {
       "sku": "601003",
@@ -529,6 +580,23 @@
       "kaffekRating": 100,
       "kaffekRatingBest": 100,
       "kaffekReviewCount": 1
+    },
+    {
+      "sku": "100822",
+      "gtin": "5601082060422",
+      "name": "Delta Cafés | Signature crema - 1 kg kaffebønner",
+      "brand": "Delta Cafés",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-delta-1000g-signature-crema-1201.webp",
+      "description": "En myk blanding med toner av honning og bær • 1 kg kaffebønner • Arabica og Robusta • Middels styrke • Toner av honning og røde bær Delta Cafés Signature Crema er en kaffe med middels styrke, laget av arabica- og robustabønner. Blandingen av asiatisk robusta og amerikansk arabica gir en balansert kopp med behagelig fylde og mild syrlighet. Toner av honning og røde bær tilfører en lett sødme, mens den myke og avrundede profilen gjør kaffen lett å nyte – enten det er til morgenkaffen eller dagens små kaffepauser. Prøv Delta Cafés Signature Crema i dag.",
+      "priceNok": 213,
+      "url": "https://kaffek.no/signature-crema-delta-cafes-kaffeboenner-1kg.html",
+      "weightGrams": "1000",
+      "beanType": "Arabica/Robusta",
+      "cupSize": null,
+      "strength": "Medium (9)",
+      "kaffekRating": null,
+      "kaffekRatingBest": null,
+      "kaffekReviewCount": null
     },
     {
       "sku": "102205",
@@ -732,7 +800,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 454
+      "kaffekReviewCount": 455
     },
     {
       "sku": "102174",
@@ -766,7 +834,7 @@
       "strength": "Meget kraftig (12)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 387
+      "kaffekReviewCount": 388
     },
     {
       "sku": "100530",
@@ -837,6 +905,23 @@
       "kaffekReviewCount": null
     },
     {
+      "sku": "100975",
+      "gtin": "8711000899465",
+      "name": "Gevalia | Original - 500 g kaffebønner",
+      "brand": "Gevalia",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-gevalia-500g-original-1201.webp",
+      "description": "Velbalanserte mellombrente kaffebønner, 100 % arabica500 g hele kaffebønner100 % arabicaMellombrent, middels intensitet (6/10)Velbalansert smak med en lett syrlig avslutningBønner fra Mellom- og Sør-AmerikaGevalia Original er en ekte klassiker med en balansert smak og en innbydende aroma. Kaffen er laget av 100 % arabica-bønner fra Mellom- og Sør-Amerika og gir en rund og behagelig smaksopplevelse – perfekt til hverdagens kaffestunder. Mal bønnene rett før brygging for å få frem mest mulig av smaken og aromaen, og nyt en deilig kopp nytraktet kaffe hjemme.",
+      "priceNok": 119,
+      "url": "https://kaffek.no/original-gevalia-500g-kaffebonner.html",
+      "weightGrams": "500",
+      "beanType": "Arabica",
+      "cupSize": null,
+      "strength": "Medium (6)",
+      "kaffekRating": null,
+      "kaffekRatingBest": null,
+      "kaffekReviewCount": null
+    },
+    {
       "sku": "102027",
       "gtin": "8003012000954",
       "name": "Gimoka | Dulcis Vitae - 1 kg kaffebønner",
@@ -868,7 +953,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 90,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 296
+      "kaffekReviewCount": 297
     },
     {
       "sku": "100791",
@@ -953,7 +1038,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 681
+      "kaffekReviewCount": 682
     },
     {
       "sku": "507001",
@@ -987,7 +1072,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 62
+      "kaffekReviewCount": 64
     },
     {
       "sku": "507002",
@@ -1019,9 +1104,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso, Lungo",
       "strength": "Kraftig (8)",
-      "kaffekRating": 87,
+      "kaffekRating": 86,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 51
+      "kaffekReviewCount": 53
     },
     {
       "sku": "507003",
@@ -1038,7 +1123,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 971
+      "kaffekReviewCount": 972
     },
     {
       "sku": "100808",
@@ -1053,9 +1138,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso, Lungo",
       "strength": "Meget kraftig (10)",
-      "kaffekRating": 86,
+      "kaffekRating": 87,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 78
+      "kaffekReviewCount": 79
     },
     {
       "sku": "100254",
@@ -1361,7 +1446,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 20
+      "kaffekReviewCount": 21
     },
     {
       "sku": "100088",
@@ -1376,9 +1461,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Kraftig (9)",
-      "kaffekRating": 96,
+      "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 130
+      "kaffekReviewCount": 132
     },
     {
       "sku": "100734",
@@ -1393,9 +1478,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Medium (7)",
-      "kaffekRating": 96,
+      "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 5
+      "kaffekReviewCount": 6
     },
     {
       "sku": "100953",
@@ -1411,6 +1496,91 @@
       "cupSize": null,
       "strength": "Kraftig (4)",
       "kaffekRating": 80,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 1
+    },
+    {
+      "sku": "100954",
+      "gtin": "7610244013853",
+      "name": "La Semeuse | Doña Juana Guatemala - 500 g kaffebønner",
+      "brand": "La Semeuse",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-la-semeuse-500g-dona-juana-1201.webp",
+      "description": "Økologiske, Fairtrade-sertifiserte kaffebønner fra Guatemala som styrker kvinnelige kaffebønder500 g hele, økologiske kaffebønner av 100 % arabicaLyst mellombrent, middels intensitet (3/5)Dyrket av kvinnelige bønder i GuatemalaToner av gule frukter, sitrus og mørk sjokoladeØkologisk (Bio Suisse)- og Fairtrade-sertifisertDoña Juana («Fru Juana» på spansk) er en vasket kaffeblanding fra Guatemala, dyrket av kvinnene i Asproguate-kooperativet i opptil 2 200 meters høyde på vulkansk jord i Chimaltenango. Gjennom programmet «Fuerza de Mujer» («Kvinnenes styrke») går en del av hvert kjøp til opplæring og støtte for kaffedyrkerne innen økonomi, helse og ernæring. Bønnene brennes i Sveits, 1 000 meter over havet, og gir en myk kaffeopplevelse med lav syre. Du kan forvente tydelige sitrus- og gulfrukttoner, etterfulgt av en langvarig avslutning med toner av melasse og mørk sjokolade. Kaffen er økologisk og Fairtrade-sertifisert og passer utmerket til espresso, presskanne eller pour-over.Kjøp La Semeuse Doña Juana-kaffebønner i dag.",
+      "priceNok": 243,
+      "url": "https://kaffek.no/dona-juana-semeuse-kaffebonner-500g.html",
+      "weightGrams": "500",
+      "beanType": "Fairtrade",
+      "cupSize": null,
+      "strength": "Medium (3)",
+      "kaffekRating": null,
+      "kaffekRatingBest": null,
+      "kaffekReviewCount": null
+    },
+    {
+      "sku": "100952",
+      "gtin": "7610244011200",
+      "name": "La Semeuse | Entre Sierras Colombia - 500 g kaffebønner",
+      "brand": "La Semeuse",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-la-semeuse-500g-entre-sierras-1201.webp",
+      "description": "Økologiske, Fairtrade-sertifiserte kaffebønner fra Colombia med søthet av karamell500 g hele, økologiske kaffebønner av 100 % arabicaMellombrent med middels intensitet (3/5)Toner av karamell, valnøtter og honningØkologisk (Bio Suisse)- og Fairtrade-sertifisertEntre Sierras er spansk for «mellom fjellkjedene» – et navn inspirert av det colombianske kooperativet med 28 kaffedyrkere som leverer bønnene fra Serranía del Perijá-regionen. Bønnene vaskes og brennes deretter skånsomt i Sveits, 1 000 meter over havet – en metode som bevarer de naturlige oljene og søtheten. Kaffen åpner med aromaer av bær og sjokolade, etterfulgt av rike toner av karamell, valnøtter og honning, med en myk og balansert avslutning. Bønnene er økologisk og Fairtrade-sertifisert, slik at hver pose bidrar til å støtte kaffedyrkerne og lokalsamfunnet. Passer til espresso, lungo eller presskanne.Bestill La Semeuse Entre Sierras-kaffebønner i dag.",
+      "priceNok": 246,
+      "url": "https://kaffek.no/entre-sierras-semeuse-kaffebonner-500g.html",
+      "weightGrams": "500",
+      "beanType": "Fairtrade, Komposterbar",
+      "cupSize": "Espresso, Lungo",
+      "strength": "Medium (3)",
+      "kaffekRating": null,
+      "kaffekRatingBest": null,
+      "kaffekReviewCount": null
+    },
+    {
+      "sku": "100949",
+      "gtin": "7610244100287",
+      "name": "La Semeuse | Mocca Surfin - 1 kg kaffebønner",
+      "brand": "La Semeuse",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-la-semeuse-1000g-mocca-surfin-1201.webp",
+      "description": "Myke, sjokoladeaktige kaffebønner, brent i de sveitsiske høylandene1 kg hele kaffebønner av 100 % arabicaMellombrent, brent i høyden i SveitsPasser perfekt til espressomaskiner og presskanneToner av kakao og ristede mandlerLav syre – for en mildere kaffeopplevelseNoen morgener krever noe litt ekstra. Det er akkurat det La Semeuse Mocca Surfin handler om. «Surfin» er et fransksveitsisk uttrykk for «ekstra fint» – og navnet gjenspeiler La Semeuses fineste bønnekvalitet. Dette er en 100 % arabica-blanding, brent i det sveitsiske høylandet og laget av bønner fra Mellom-Amerika, Brasil og Etiopia. Resultatet er en myk og mild kaffe med mye karakter. Hver slurk byr på delikate toner av kakao og ristet mandel, etterfulgt av en varm og fyldig avslutning. Brygg en espresso i maskinen eller lag en kanne i presskannen – uansett får du en liten nytelse i hver kopp.Bestill en pose La Semeuse Mocca Surfin-kaffebønner i dag.",
+      "priceNok": 295,
+      "url": "https://kaffek.no/mocca-surfin-semeuse-kaffebonner-1kg.html",
+      "weightGrams": "1000",
+      "beanType": "Arabica",
+      "cupSize": null,
+      "strength": "Medium (3)",
+      "kaffekRating": 100,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 2
+    },
+    {
+      "sku": "100950",
+      "gtin": "7610244100706",
+      "name": "La Semeuse | Mocca Surfin - 500 g kaffebønner",
+      "brand": "La Semeuse",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-la-semeuse-500g-mocca-surfin-1201.webp",
+      "description": "Kaffebønner med myke toner av kakao og ristede mandler500 g hele kaffebønner av 100 % arabicaMellombrent, brent i høyden i SveitsPasser til espresso, ristretto og lungoToner av kakao og ristede mandlerNaturlig lav syre – ingen skarp bitterhetLa Semeuse Mocca Surfin har fått navnet sitt fra det fransksveitsiske ordet «Surfin», som betyr «ekstra fint» – en betegnelse på merkets fineste bønnekvalitet. Denne posen på 500 g inneholder 100 % arabica-bønner, brent i 1 000 meters høyde i de sveitsiske fjellene. Den langsomme brenningsprosessen bidrar til å dempe bitterhet og syre. Bønner fra Mellom-Amerika, Brasil og Etiopia forenes i en rund og sjokoladepreget kaffe med toner av ristet mandel. Den passer til ristretto, espresso eller lungo – alt etter hva morgenen byr på.Bestill en pose på 500 g med La Semeuse Mocca Surfin-kaffebønner.",
+      "priceNok": 158,
+      "url": "https://kaffek.no/mocca-surfin-semeuse-kaffebonner-500g.html",
+      "weightGrams": "500",
+      "beanType": "Arabica",
+      "cupSize": "Ristretto, Espresso, Lungo",
+      "strength": "Medium (3)",
+      "kaffekRating": null,
+      "kaffekRatingBest": null,
+      "kaffekReviewCount": null
+    },
+    {
+      "sku": "100951",
+      "gtin": "7610244014089",
+      "name": "La Semeuse | Soleil Levant - 500 g kaffebønner",
+      "brand": "La Semeuse",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-la-semeuse-500g-soleil-levant-1201.webp",
+      "description": "Økologiske kaffebønner med en kraftig finish av mørk sjokolade og pepper500 g hele kaffebønner av 100 % arabicaMørkbrent, brent i høyden i SveitsØkologisk sertifisert (Bio Suisse) og Fairtrade-sertifisertPasser til espresso eller filterkaffeToner av mørk sjokolade, sitron og pepperLa Semeuse Soleil Levant har fått navnet sitt fra det franske uttrykket for «den oppgående solen» – et symbol på en ny begynnelse og en kaffe som forener smak og omtanke. Laget av arabica-bønner fra Etiopia og Peru er den Bio Suisse-sertifisert og Fairtrade-sertifisert, noe som bidrar til rettferdige arbeidsvilkår og mer bærekraftig kaffeproduksjon. Som all kaffe fra La Semeuse brennes den i høyden i de sveitsiske fjellene, noe som gir en fyldig og balansert kaffe uten bitterhet. Toner av mørk sjokolade, sitron og pepper gir en livlig og kompleks smaksopplevelse.Bestill en pose La Semeuse Soleil Levant-kaffebønner.",
+      "priceNok": 221,
+      "url": "https://kaffek.no/soleil-levant-semeuse-kaffebonner-500g.html",
+      "weightGrams": "500",
+      "beanType": "Fairtrade, Arabica",
+      "cupSize": null,
+      "strength": "Kraftig (4)",
+      "kaffekRating": 100,
       "kaffekRatingBest": 100,
       "kaffekReviewCount": 1
     },
@@ -1478,9 +1648,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Kraftig (8)",
-      "kaffekRating": 95,
+      "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 470
+      "kaffekReviewCount": 471
     },
     {
       "sku": "500058",
@@ -1497,7 +1667,7 @@
       "strength": "Mild (3)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 88
+      "kaffekReviewCount": 89
     },
     {
       "sku": "500056",
@@ -1514,7 +1684,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 152
+      "kaffekReviewCount": 153
     },
     {
       "sku": "100413",
@@ -1531,7 +1701,7 @@
       "strength": "Meget kraftig (9)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 16
+      "kaffekReviewCount": 17
     },
     {
       "sku": "500016",
@@ -1548,7 +1718,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 528
+      "kaffekReviewCount": 529
     },
     {
       "sku": "100414",
@@ -1563,9 +1733,9 @@
       "beanType": null,
       "cupSize": "Espresso",
       "strength": "Kraftig (7)",
-      "kaffekRating": 91,
+      "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 16
+      "kaffekReviewCount": 17
     },
     {
       "sku": "500057",
@@ -1582,7 +1752,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 98,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 58
+      "kaffekReviewCount": 59
     },
     {
       "sku": "500064",
@@ -1614,9 +1784,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso",
       "strength": "Meget kraftig (10)",
-      "kaffekRating": 95,
+      "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 4
+      "kaffekReviewCount": 5
     },
     {
       "sku": "100411",
@@ -1650,7 +1820,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1430
+      "kaffekReviewCount": 1432
     },
     {
       "sku": "500065",
@@ -1682,9 +1852,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Kraftig (8)",
-      "kaffekRating": 87,
+      "kaffekRating": 85,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 3
+      "kaffekReviewCount": 4
     },
     {
       "sku": "500017",
@@ -1701,7 +1871,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 236
+      "kaffekReviewCount": 237
     },
     {
       "sku": "100728",
@@ -1733,9 +1903,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Kraftig (8)",
-      "kaffekRating": 90,
+      "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 6
+      "kaffekReviewCount": 7
     },
     {
       "sku": "500007",
@@ -1770,6 +1940,23 @@
       "kaffekRating": 90,
       "kaffekRatingBest": 100,
       "kaffekReviewCount": 2
+    },
+    {
+      "sku": "100856",
+      "gtin": "7310050012544",
+      "name": "Löfbergs | Brazil - 1 kg kaffebønner",
+      "brand": "Löfbergs",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-lofbergs-1000g-brazil-1201.webp",
+      "description": "Single origin brasilianske kaffebønner, Rainforest Alliance-sertifisert • 1 kg hele kaffebønner • Mellombrenning, single origin 100 % arabica fra Brasil • Rainforest Alliance-sertifisert • Smakstoner: søt og nøtteaktig, med toner av fudge og melkesjokolade Löfbergs Brazil kaffebønner er et naturlig søtt og nøtteaktig valg med ekte karakter. Single origin og 100 % arabica, dyrket i Brasil, er bønnene langsomt brent for å fremheve den naturlige søtheten, med toner av karamell og melkesjokolade gjennom hele profilen. Rainforest Alliance-sertifisert, slik at kvalitet og ansvarlig innkjøp går hånd i hånd. Mal friske bønner til espresso, en mokakjele eller din kaffebønnemaskin. Kjøp Löfbergs Brazil kaffebønner i dag.",
+      "priceNok": 217,
+      "url": "https://kaffek.no/brazil-lofbergs-kaffeboenner-1kg.html",
+      "weightGrams": "1000",
+      "beanType": "Rainforest alliance, Arabica",
+      "cupSize": "Espresso",
+      "strength": "Medium (3)",
+      "kaffekRating": 60,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 1
     },
     {
       "sku": "100855",
@@ -1954,9 +2141,9 @@
       "beanType": "Rainforest alliance",
       "cupSize": null,
       "strength": "Kraftig (4)",
-      "kaffekRating": 53,
+      "kaffekRating": 65,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 3
+      "kaffekReviewCount": 4
     },
     {
       "sku": "100477",
@@ -1988,9 +2175,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Medium (3)",
-      "kaffekRating": 95,
+      "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 4
+      "kaffekReviewCount": 5
     },
     {
       "sku": "100482",
@@ -2073,9 +2260,9 @@
       "beanType": "Rainforest alliance, Arabica/Robusta",
       "cupSize": "Espresso",
       "strength": "Medium (5)",
-      "kaffekRating": 93,
+      "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 3
+      "kaffekReviewCount": 4
     },
     {
       "sku": "100503",
@@ -2090,9 +2277,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Kraftig (8)",
-      "kaffekRating": 97,
+      "kaffekRating": 98,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 7
+      "kaffekReviewCount": 8
     },
     {
       "sku": "100505",
@@ -2141,9 +2328,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso",
       "strength": "Meget kraftig (9)",
-      "kaffekRating": 92,
+      "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 5
+      "kaffekReviewCount": 6
     },
     {
       "sku": "100796",
@@ -2160,7 +2347,7 @@
       "strength": "Kraftig (6)",
       "kaffekRating": 100,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 3
+      "kaffekReviewCount": 4
     },
     {
       "sku": "100797",
@@ -2192,9 +2379,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso",
       "strength": "Meget kraftig (9)",
-      "kaffekRating": 95,
+      "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 15
+      "kaffekReviewCount": 16
     },
     {
       "sku": "100794",
@@ -2260,9 +2447,26 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Meget kraftig (5)",
-      "kaffekRating": 84,
+      "kaffekRating": 85,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 43
+      "kaffekReviewCount": 44
+    },
+    {
+      "sku": "509001",
+      "gtin": "8003410212690",
+      "name": "Segafredo | Espresso Casa - 1 kg Kaffebønner",
+      "brand": "Segafredo",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-segafredo-1000g-espresso-casa-v2-1201.webp",
+      "description": "Er du på jakt etter en kaffe som er perfekt både til espresso og filterkaffe? Da er dette kaffen for deg. Segafredos Casa-blanding er laget av Arabica- og Robusta-bønner som er lettere brent enn tradisjonell italiensk kaffe. Det gir kaffen en krydret espresso uten bitterhet. Kaffen er lettdrikkelig og har en delikat crema. De brasilianske bønnene har aromatiske undertoner av ristet brød og nøtter, noe som gjør den perfekt å nyte sammen med for eksempel en bit mørk sjokolade. Segafrado Zanetti overvåker alle deler av produksjonsprosessen. De brasilianske bønnene kommer fra deres egen kaffeplantasje, og de er nøye plukket slik at kun de beste bønnene kommer med i den endelige blandingen. Selskapet har blandet og brent kaffe i årevis. illy kaffe serveres i kafeer og restauranter over hele verden.  Du har sannsynligvis allerede smakt kaffen deres, og nå kan du nyte den hjemme. Med denne posen med 1000g bønner kan du nyte espresso eller større kopper kaffe i lang tid. Smak på håndverket og lidenskapen bak denne gamle og tradisjonsrike oppskriften. Vi anbefaler at du maler kaffebønnene rett før bruk for å få det beste resultatet. ",
+      "priceNok": 190,
+      "url": "https://kaffek.no/espresso-casa-segafredo-kaffebonner.html",
+      "weightGrams": "1000",
+      "beanType": "Arabica/Robusta",
+      "cupSize": null,
+      "strength": "Meget kraftig (9)",
+      "kaffekRating": 90,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 91
     },
     {
       "sku": "509000",
@@ -2279,7 +2483,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 410
+      "kaffekReviewCount": 411
     },
     {
       "sku": "509004",
@@ -2313,7 +2517,7 @@
       "strength": "Kraftig (3)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 136
+      "kaffekReviewCount": 137
     },
     {
       "sku": "509002",
@@ -2364,7 +2568,7 @@
       "strength": "Meget kraftig (11)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 214
+      "kaffekReviewCount": 215
     },
     {
       "sku": "102263",
@@ -2381,7 +2585,7 @@
       "strength": "Medium (8)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 98
+      "kaffekReviewCount": 99
     },
     {
       "sku": "102264",
@@ -2551,7 +2755,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 235
+      "kaffekReviewCount": 236
     },
     {
       "sku": "605016",
@@ -2586,6 +2790,23 @@
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
       "kaffekReviewCount": 15
+    },
+    {
+      "sku": "605013",
+      "gtin": "8003753970066",
+      "name": "illy | Ethiopia - 250 g. kaffebønner",
+      "brand": "illy",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-illy-250g-etiopia-1201.webp",
+      "description": "Illy Ethiopia er en eksklusiv blanding av hele Arabica-bønner fra Yrgacheffe-regionen i Etiopia. Det er snakk om en mellomristet kaffe med blide smaksnoter av jasmin og sitrusfrukter. Prøv den lette og elegante kaffen, og kos deg med en perfekt blanding av bitterhet og sødme.",
+      "priceNok": 90,
+      "url": "https://kaffek.no/ethiopia-kaffebonner-250-g-illy.html",
+      "weightGrams": "250",
+      "beanType": "Arabica",
+      "cupSize": null,
+      "strength": "Mild (3)",
+      "kaffekRating": 88,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 58
     },
     {
       "sku": "605015",
@@ -2636,7 +2857,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 93
+      "kaffekReviewCount": 94
     },
     {
       "sku": "605007",
@@ -2653,7 +2874,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 55
+      "kaffekReviewCount": 56
     },
     {
       "sku": "100363",

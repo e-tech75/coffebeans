@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:33:59Z",
+  "generatedAt": "2026-12-13T16:50:28Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
   "count": 170,
   "beans": [
@@ -256,7 +256,7 @@
       "strength": "Meget kraftig (9)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 50
+      "kaffekReviewCount": 52
     },
     {
       "sku": "100313",
@@ -443,7 +443,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 140
+      "kaffekReviewCount": 141
     },
     {
       "sku": "601006",
@@ -664,7 +664,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 134
+      "kaffekReviewCount": 135
     },
     {
       "sku": "100861",
@@ -800,7 +800,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 455
+      "kaffekReviewCount": 456
     },
     {
       "sku": "102174",
@@ -1055,7 +1055,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1238
+      "kaffekReviewCount": 1239
     },
     {
       "sku": "100806",
@@ -1072,7 +1072,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 64
+      "kaffekReviewCount": 65
     },
     {
       "sku": "507002",
@@ -1104,9 +1104,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso, Lungo",
       "strength": "Kraftig (8)",
-      "kaffekRating": 86,
+      "kaffekRating": 87,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 53
+      "kaffekReviewCount": 54
     },
     {
       "sku": "507003",
@@ -1140,7 +1140,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 85,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 82
+      "kaffekReviewCount": 84
     },
     {
       "sku": "100254",
@@ -1327,7 +1327,7 @@
       "strength": "Kraftig (11)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 16
+      "kaffekReviewCount": 17
     },
     {
       "sku": "100615",
@@ -1342,9 +1342,9 @@
       "beanType": null,
       "cupSize": null,
       "strength": "Kraftig (11)",
-      "kaffekRating": 95,
+      "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 8
+      "kaffekReviewCount": 9
     },
     {
       "sku": "100616",
@@ -1361,7 +1361,7 @@
       "strength": "Meget kraftig (12)",
       "kaffekRating": 98,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 16
+      "kaffekReviewCount": 17
     },
     {
       "sku": "100703",
@@ -1427,9 +1427,9 @@
       "beanType": null,
       "cupSize": null,
       "strength": "Medium (7)",
-      "kaffekRating": 93,
+      "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 15
+      "kaffekReviewCount": 16
     },
     {
       "sku": "100401",
@@ -1718,7 +1718,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 529
+      "kaffekReviewCount": 530
     },
     {
       "sku": "100414",

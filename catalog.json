@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T13:54:19Z",
+  "generatedAt": "2026-12-17T09:06:27Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
-  "count": 170,
+  "count": 169,
   "beans": [
     {
       "sku": "100910",
@@ -103,7 +103,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 86,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 31
+      "kaffekReviewCount": 32
     },
     {
       "sku": "102199",
@@ -120,7 +120,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 39
+      "kaffekReviewCount": 40
     },
     {
       "sku": "100730",
@@ -647,7 +647,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 87,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 86
+      "kaffekReviewCount": 87
     },
     {
       "sku": "102208",
@@ -1038,7 +1038,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 684
+      "kaffekReviewCount": 686
     },
     {
       "sku": "507001",
@@ -1055,7 +1055,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1242
+      "kaffekReviewCount": 1243
     },
     {
       "sku": "100806",
@@ -1072,7 +1072,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 65
+      "kaffekReviewCount": 66
     },
     {
       "sku": "507002",
@@ -1089,7 +1089,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 800
+      "kaffekReviewCount": 802
     },
     {
       "sku": "100807",
@@ -1123,7 +1123,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 976
+      "kaffekReviewCount": 977
     },
     {
       "sku": "100808",
@@ -1138,9 +1138,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso, Lungo",
       "strength": "Meget kraftig (10)",
-      "kaffekRating": 85,
+      "kaffekRating": 86,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 84
+      "kaffekReviewCount": 87
     },
     {
       "sku": "100254",
@@ -1174,7 +1174,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 89,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 234
+      "kaffekReviewCount": 235
     },
     {
       "sku": "507006",
@@ -1463,7 +1463,7 @@
       "strength": "Kraftig (9)",
       "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 134
+      "kaffekReviewCount": 135
     },
     {
       "sku": "100734",
@@ -2039,9 +2039,9 @@
       "beanType": "Koffeinfri",
       "cupSize": null,
       "strength": "Medium (3)",
-      "kaffekRating": 93,
+      "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 43
+      "kaffekReviewCount": 44
     },
     {
       "sku": "100114",
@@ -2483,24 +2483,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 414
-    },
-    {
-      "sku": "509004",
-      "gtin": "5900420070957",
-      "name": "Segafredo | Selezione Arabica  - 1000 g. Kaffebønner",
-      "brand": "Segafredo",
-      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-segafredo-1000g-selezione-arabica-vellutato-e-aromatico-1201.webp",
-      "description": "Si hei til Segafredos 100% Arabica kaffeblanding! Denne blandingen av Arabica-bønner fra Sentral- og Sør-Amerika er silkemyk og proppfull av aroma. Krydret, intens, men likevel delikat – denne kaffen vil garantert glede alle kaffeelskere. Kjenn på blomsteraromaen av Arabica-bønner og smak på undertonene av sjokolade og nøtter. Denne kaffen er virkelig en godbit for alle sansene dine. Når du har en brygget koppen ferdig, vil du se at den toppes med en jevn crema. Den myke teksturen i denne kaffen gjør den perfekt til alle typer kaffedrikker du måtte ha lyst på. Opplev de høye standardene og kvaliteten til Segafredo Zanetti-kaffen. Denne Bologna-baserte produsenten har laget blandinger som nytes over hele verden helt siden 1973. Deres sans for detaljer gjennom hele produksjonsprosessen kan merkes i hver enkelt kopp kaffe som serveres.Bestill posen din med 1000g kaffebønner i dag fra Kaffekapslen og nyt denne Selezione Arabica-blandingen. Vi anbefaler at du maler bønnene rett før brygging for å oppleve detaljene i aroma og smak på best mulig måte.",
-      "priceNok": 227,
-      "url": "https://kaffek.no/selezione-arabica-segafredo-kaffebonner.html",
-      "weightGrams": "1000",
-      "beanType": "Arabica",
-      "cupSize": null,
-      "strength": "Medium (3)",
-      "kaffekRating": 87,
-      "kaffekRatingBest": 100,
-      "kaffekReviewCount": 76
+      "kaffekReviewCount": 415
     },
     {
       "sku": "509003",
@@ -2568,7 +2551,7 @@
       "strength": "Meget kraftig (11)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 217
+      "kaffekReviewCount": 218
     },
     {
       "sku": "102263",

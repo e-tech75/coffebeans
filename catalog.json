@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T09:06:27Z",
+  "generatedAt": "2026-12-18T09:02:30Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
-  "count": 169,
+  "count": 170,
   "beans": [
     {
       "sku": "100910",
@@ -271,9 +271,9 @@
       "beanType": "Rainforest alliance, Arabica",
       "cupSize": "Lungo",
       "strength": "Medium (3)",
-      "kaffekRating": 95,
+      "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 4
+      "kaffekReviewCount": 5
     },
     {
       "sku": "100314",
@@ -443,7 +443,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 142
+      "kaffekReviewCount": 143
     },
     {
       "sku": "601006",
@@ -494,7 +494,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 141
+      "kaffekReviewCount": 142
     },
     {
       "sku": "601003",
@@ -817,7 +817,7 @@
       "strength": "Kraftig (9)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 238
+      "kaffekReviewCount": 239
     },
     {
       "sku": "102170",
@@ -936,7 +936,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 83,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 219
+      "kaffekReviewCount": 220
     },
     {
       "sku": "102024",
@@ -1038,7 +1038,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 686
+      "kaffekReviewCount": 687
     },
     {
       "sku": "507001",
@@ -1070,9 +1070,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Medium (6)",
-      "kaffekRating": 88,
+      "kaffekRating": 89,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 66
+      "kaffekReviewCount": 67
     },
     {
       "sku": "507002",
@@ -1089,7 +1089,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 802
+      "kaffekReviewCount": 803
     },
     {
       "sku": "100807",
@@ -1106,7 +1106,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 87,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 55
+      "kaffekReviewCount": 57
     },
     {
       "sku": "507003",
@@ -1121,9 +1121,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Meget kraftig (10)",
-      "kaffekRating": 93,
+      "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 977
+      "kaffekReviewCount": 979
     },
     {
       "sku": "100808",
@@ -1140,7 +1140,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 86,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 87
+      "kaffekReviewCount": 88
     },
     {
       "sku": "100254",
@@ -1461,9 +1461,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Kraftig (9)",
-      "kaffekRating": 96,
+      "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 135
+      "kaffekReviewCount": 137
     },
     {
       "sku": "100734",
@@ -1684,7 +1684,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 154
+      "kaffekReviewCount": 155
     },
     {
       "sku": "100413",
@@ -1767,9 +1767,9 @@
       "beanType": null,
       "cupSize": "Espresso",
       "strength": "Kraftig (8)",
-      "kaffekRating": 95,
+      "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 70
+      "kaffekReviewCount": 71
     },
     {
       "sku": "100544",
@@ -2175,9 +2175,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Medium (3)",
-      "kaffekRating": 96,
+      "kaffekRating": 87,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 5
+      "kaffekReviewCount": 6
     },
     {
       "sku": "100482",
@@ -2486,6 +2486,23 @@
       "kaffekReviewCount": 415
     },
     {
+      "sku": "509004",
+      "gtin": "5900420070957",
+      "name": "Segafredo | Selezione Arabica  - 1000 g. Kaffebønner",
+      "brand": "Segafredo",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-segafredo-1000g-selezione-arabica-vellutato-e-aromatico-1201.webp",
+      "description": "Si hei til Segafredos 100% Arabica kaffeblanding! Denne blandingen av Arabica-bønner fra Sentral- og Sør-Amerika er silkemyk og proppfull av aroma. Krydret, intens, men likevel delikat – denne kaffen vil garantert glede alle kaffeelskere. Kjenn på blomsteraromaen av Arabica-bønner og smak på undertonene av sjokolade og nøtter. Denne kaffen er virkelig en godbit for alle sansene dine. Når du har en brygget koppen ferdig, vil du se at den toppes med en jevn crema. Den myke teksturen i denne kaffen gjør den perfekt til alle typer kaffedrikker du måtte ha lyst på. Opplev de høye standardene og kvaliteten til Segafredo Zanetti-kaffen. Denne Bologna-baserte produsenten har laget blandinger som nytes over hele verden helt siden 1973. Deres sans for detaljer gjennom hele produksjonsprosessen kan merkes i hver enkelt kopp kaffe som serveres.Bestill posen din med 1000g kaffebønner i dag fra Kaffekapslen og nyt denne Selezione Arabica-blandingen. Vi anbefaler at du maler bønnene rett før brygging for å oppleve detaljene i aroma og smak på best mulig måte.",
+      "priceNok": 227,
+      "url": "https://kaffek.no/selezione-arabica-segafredo-kaffebonner.html",
+      "weightGrams": "1000",
+      "beanType": "Arabica",
+      "cupSize": null,
+      "strength": "Medium (3)",
+      "kaffekRating": 87,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 76
+    },
+    {
       "sku": "509003",
       "gtin": "9001810011607",
       "name": "Segafredo | Selezione Crema - 1 kg kaffebønner",
@@ -2551,7 +2568,7 @@
       "strength": "Meget kraftig (11)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 218
+      "kaffekReviewCount": 219
     },
     {
       "sku": "102263",
@@ -2600,9 +2617,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Medium (6)",
-      "kaffekRating": 96,
+      "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 14
+      "kaffekReviewCount": 15
     },
     {
       "sku": "601026",

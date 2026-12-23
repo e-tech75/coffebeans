@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T09:45:16Z",
+  "generatedAt": "2026-12-23T09:22:48Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
-  "count": 170,
+  "count": 167,
   "beans": [
     {
       "sku": "100910",
@@ -70,23 +70,6 @@
       "kaffekRating": null,
       "kaffekRatingBest": null,
       "kaffekReviewCount": null
-    },
-    {
-      "sku": "100732",
-      "gtin": "5701115702326",
-      "name": "Black Coffee Roasters | Crema - 400 g kaffebønner",
-      "brand": "Black Coffee Roasters",
-      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-black_coffee_roasters-400g-crema-1201.webp",
-      "description": "En balansert kaffe for hyggelige stunder • 400 g kaffebønner • Bønner hovedsakelig fra Sør-Amerika • Myk og rund profil med lett bitterhet • Noter av røde bær, nøtter og karamell Black Coffee Roasters Crema er en nøye sammensatt blanding, brent i Aarhus, Danmark, av utvalgte bønner. Den er laget for å gi deg en balansert og lettdrikkelig kopp du kan nyte når som helst på dagen. Smaken er myk og rund, med milde frukttoner, et hint av sødme og en lett bitterhet som holder den godt balansert. En kaffe som passer like godt til rolige stunder som til gode samtaler. Ta med deg Black Coffee Roasters Crema-bønnene hjem og begynn å brygge hygge.",
-      "priceNok": 80,
-      "url": "https://kaffek.no/crema-black-coffee-roasters-400g-kaffeboenner.html",
-      "weightGrams": "400",
-      "beanType": null,
-      "cupSize": null,
-      "strength": "Medium (6)",
-      "kaffekRating": 80,
-      "kaffekRatingBest": 100,
-      "kaffekReviewCount": 3
     },
     {
       "sku": "102198",
@@ -188,7 +171,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 40
+      "kaffekReviewCount": 41
     },
     {
       "sku": "100218",
@@ -526,9 +509,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": "Espresso",
       "strength": "Meget kraftig (14)",
-      "kaffekRating": null,
-      "kaffekRatingBest": null,
-      "kaffekReviewCount": null
+      "kaffekRating": 100,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 1
     },
     {
       "sku": "100819",
@@ -560,9 +543,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Medium (9)",
-      "kaffekRating": 40,
+      "kaffekRating": 70,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1
+      "kaffekReviewCount": 2
     },
     {
       "sku": "100821",
@@ -817,7 +800,7 @@
       "strength": "Kraftig (9)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 239
+      "kaffekReviewCount": 240
     },
     {
       "sku": "102170",
@@ -868,7 +851,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 100,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1
+      "kaffekReviewCount": 2
     },
     {
       "sku": "100531",
@@ -936,7 +919,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 83,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 220
+      "kaffekReviewCount": 221
     },
     {
       "sku": "102024",
@@ -1021,7 +1004,7 @@
       "strength": "Mild (4)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 260
+      "kaffekReviewCount": 261
     },
     {
       "sku": "507000",
@@ -1038,7 +1021,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 692
+      "kaffekReviewCount": 693
     },
     {
       "sku": "507001",
@@ -1055,7 +1038,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1250
+      "kaffekReviewCount": 1251
     },
     {
       "sku": "100806",
@@ -1072,7 +1055,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 90,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 75
+      "kaffekReviewCount": 77
     },
     {
       "sku": "507002",
@@ -1174,7 +1157,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 89,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 237
+      "kaffekReviewCount": 238
     },
     {
       "sku": "507006",
@@ -1959,23 +1942,6 @@
       "kaffekReviewCount": 1
     },
     {
-      "sku": "100855",
-      "gtin": "7310050012520",
-      "name": "Löfbergs | Espresso - 1 kg kaffebønner",
-      "brand": "Löfbergs",
-      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-lofbergs-1000g-espresso-1201.webp",
-      "description": "Rainforest Alliance-sertifiserte espressobønner, langsomt brent for ekstra dybde • 1 kg hele kaffebønner • Mørk brenning, langsomt brent, 100 % arabica • Rainforest Alliance-sertifisert • Bønner fra Sør-Amerika og Øst-Afrika • Smakstoner: mørk sjokolade, ristede mandler og varme krydder Löfbergs Espresso kaffebønner er et rikt og intenst valg for dem som vil ha skikkelig dybde i koppen. Bønnene er langsomt brent for å hente det beste ut av hver bønne, og de har den kraftige karakteren til en klassisk espressoblanding med toner av mørk sjokolade, ristede mandler og varme krydder. Laget av 100 % arabica fra Sør-Amerika og Øst-Afrika, Rainforest Alliance-sertifisert. Nyt dem som ren espresso eller bruk dem som base i dine favorittmlekedrikker. Bestill Löfbergs Espresso kaffebønner i dag.",
-      "priceNok": 221,
-      "url": "https://kaffek.no/espresso-lofbergs-kaffeboenner-1kg.html",
-      "weightGrams": "1000",
-      "beanType": "Rainforest alliance, Arabica",
-      "cupSize": "Espresso",
-      "strength": "Meget kraftig (5)",
-      "kaffekRating": 60,
-      "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1
-    },
-    {
       "sku": "100853",
       "gtin": "7310050012278",
       "name": "Löfbergs | Økologisk Mellombrent - 400 g kaffebønner",
@@ -2127,23 +2093,6 @@
       "kaffekRating": 86,
       "kaffekRatingBest": 100,
       "kaffekReviewCount": 7
-    },
-    {
-      "sku": "100481",
-      "gtin": "8000070057753",
-      "name": "Merrild | Crema - 400g kaffebønner",
-      "brand": "Merrild",
-      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-merrild-400g-crema-rfa-1201.webp",
-      "description": "En førsteklasses kaffe med dype sjokoladetoner • Mellombrent • 400g kaffebønner • Fyldig kaffe med toner av mørk sjokolade • 100 % Arabica-bønner sertifisert av Rainforest Alliance Denne nøye sammensatte blandingen fra Merrild er laget av Arabica-bønner av høy kvalitet, ansvarlig dyrket og håndplukket i høylandet i Sør-Amerika. Bønnene er vasket og saktebrent for å fremheve en fyldig smak, rund aroma og rike toner av mørk sjokolade. Med sin balanserte profil og førsteklasses preg er denne mellombrente kaffen et godt valg for kaffeelskere som verdsetter både smak og bærekraft. Velg denne pakken på 1 kg for en raffinert kaffe-opplevelse, hver dag.",
-      "priceNok": 105,
-      "url": "https://kaffek.no/crema-merrild-kaffebonner-400g.html",
-      "weightGrams": "400",
-      "beanType": "Rainforest alliance",
-      "cupSize": null,
-      "strength": "Kraftig (4)",
-      "kaffekRating": 65,
-      "kaffekRatingBest": 100,
-      "kaffekReviewCount": 4
     },
     {
       "sku": "100477",
@@ -2585,7 +2534,7 @@
       "strength": "Medium (8)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 101
+      "kaffekReviewCount": 102
     },
     {
       "sku": "102264",

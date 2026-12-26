@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T09:43:41Z",
+  "generatedAt": "2026-12-26T09:17:35Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
-  "count": 170,
+  "count": 169,
   "beans": [
     {
       "sku": "100910",
@@ -477,7 +477,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 145
+      "kaffekReviewCount": 146
     },
     {
       "sku": "601002",
@@ -494,7 +494,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 144
+      "kaffekReviewCount": 145
     },
     {
       "sku": "601003",
@@ -698,7 +698,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 100,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1
+      "kaffekReviewCount": 2
     },
     {
       "sku": "100863",
@@ -817,7 +817,7 @@
       "strength": "Kraftig (9)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 240
+      "kaffekReviewCount": 241
     },
     {
       "sku": "102170",
@@ -1038,7 +1038,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 693
+      "kaffekReviewCount": 694
     },
     {
       "sku": "507001",
@@ -1055,7 +1055,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1254
+      "kaffekReviewCount": 1255
     },
     {
       "sku": "100806",
@@ -1089,7 +1089,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 809
+      "kaffekReviewCount": 811
     },
     {
       "sku": "100807",
@@ -1106,7 +1106,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 61
+      "kaffekReviewCount": 62
     },
     {
       "sku": "507003",
@@ -1123,7 +1123,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 989
+      "kaffekReviewCount": 990
     },
     {
       "sku": "100808",
@@ -1140,7 +1140,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 85,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 99
+      "kaffekReviewCount": 102
     },
     {
       "sku": "100254",
@@ -1461,9 +1461,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Kraftig (9)",
-      "kaffekRating": 95,
+      "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 137
+      "kaffekReviewCount": 138
     },
     {
       "sku": "100734",
@@ -1650,7 +1650,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 474
+      "kaffekReviewCount": 476
     },
     {
       "sku": "500058",
@@ -2231,23 +2231,6 @@
       "kaffekReviewCount": 3
     },
     {
-      "sku": "100504",
-      "gtin": "4006581017716",
-      "name": "Mövenpick | Caffè Crema - 1 kg kaffebønner",
-      "brand": "Mövenpick",
-      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-movenpick-1000g-caffe-crema-1201.webp",
-      "description": "En aromatisk blanding med en gyllen crema på toppen • 1 kg kaffebønner • Middels intensitet • Aromatisk • 100 % Arabica-bønner Delikat og aromatisk – Mövenpick Caffè Crema er et flott valg for deg som liker å slappe av med en god kopp kaffe. Den er laget av Arabica-bønner fra høylandet, nøye og langsomt brent for å fremheve deres naturlige smak og aroma. Resultatet er en mild, balansert kopp med en fløyelsmyk gyllen crema på toppen. Nyt den alene for en rund og harmonisk kaffe, eller bruk den som base for cappuccino, latte og andre kafé-drikker når du ønsker noe litt mer raffinert hjemme. Ikke gå glipp av denne aromatiske favoritten – skaff deg din i dag.",
-      "priceNok": 254,
-      "url": "https://kaffek.no/crema-movenpick-kaffeboenner-1kg.html",
-      "weightGrams": "1000",
-      "beanType": "Arabica",
-      "cupSize": null,
-      "strength": "Medium (6)",
-      "kaffekRating": 100,
-      "kaffekRatingBest": 100,
-      "kaffekReviewCount": 16
-    },
-    {
       "sku": "100508",
       "gtin": "4006581012421",
       "name": "Mövenpick | Caffè Crema - Auténtico - 1 kg kaffebønner",
@@ -2549,9 +2532,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Medium (6)",
-      "kaffekRating": 97,
+      "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 142
+      "kaffekReviewCount": 144
     },
     {
       "sku": "102265",
@@ -2704,7 +2687,7 @@
       "strength": "Meget kraftig (9)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 55
+      "kaffekReviewCount": 56
     },
     {
       "sku": "100628",
@@ -2874,7 +2857,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 56
+      "kaffekReviewCount": 57
     },
     {
       "sku": "100363",

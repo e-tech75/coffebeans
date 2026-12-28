@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:40:27Z",
+  "generatedAt": "2026-12-28T10:36:23Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
   "count": 170,
   "beans": [
@@ -120,7 +120,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 40
+      "kaffekReviewCount": 41
     },
     {
       "sku": "100730",
@@ -203,9 +203,9 @@
       "beanType": null,
       "cupSize": null,
       "strength": "Kraftig (8)",
-      "kaffekRating": 90,
+      "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 12
+      "kaffekReviewCount": 13
     },
     {
       "sku": "100214",
@@ -477,7 +477,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 147
+      "kaffekReviewCount": 148
     },
     {
       "sku": "601002",
@@ -494,7 +494,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 145
+      "kaffekReviewCount": 146
     },
     {
       "sku": "601003",
@@ -613,7 +613,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 123
+      "kaffekReviewCount": 124
     },
     {
       "sku": "102207",
@@ -630,7 +630,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 86,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 124
+      "kaffekReviewCount": 125
     },
     {
       "sku": "102206",
@@ -664,7 +664,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 136
+      "kaffekReviewCount": 137
     },
     {
       "sku": "100861",
@@ -764,9 +764,9 @@
       "beanType": null,
       "cupSize": null,
       "strength": "Medium (5)",
-      "kaffekRating": 100,
+      "kaffekRating": 60,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1
+      "kaffekReviewCount": 2
     },
     {
       "sku": "100971",
@@ -800,7 +800,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 459
+      "kaffekReviewCount": 461
     },
     {
       "sku": "102174",
@@ -936,7 +936,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 83,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 221
+      "kaffekReviewCount": 222
     },
     {
       "sku": "102024",
@@ -953,7 +953,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 90,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 299
+      "kaffekReviewCount": 300
     },
     {
       "sku": "100791",
@@ -1055,7 +1055,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1256
+      "kaffekReviewCount": 1257
     },
     {
       "sku": "100806",
@@ -1072,7 +1072,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 90,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 80
+      "kaffekReviewCount": 81
     },
     {
       "sku": "507002",
@@ -1089,7 +1089,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 814
+      "kaffekReviewCount": 816
     },
     {
       "sku": "100807",
@@ -1123,7 +1123,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 990
+      "kaffekReviewCount": 992
     },
     {
       "sku": "100808",
@@ -1140,7 +1140,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 85,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 104
+      "kaffekReviewCount": 106
     },
     {
       "sku": "100254",
@@ -1157,7 +1157,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 89,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 66
+      "kaffekReviewCount": 67
     },
     {
       "sku": "507004",
@@ -1174,7 +1174,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 89,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 238
+      "kaffekReviewCount": 239
     },
     {
       "sku": "507006",
@@ -1242,7 +1242,7 @@
       "strength": "Kraftig (9)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 13
+      "kaffekReviewCount": 14
     },
     {
       "sku": "100461",
@@ -1291,9 +1291,9 @@
       "beanType": null,
       "cupSize": null,
       "strength": "Medium (7)",
-      "kaffekRating": 96,
+      "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 5
+      "kaffekReviewCount": 6
     },
     {
       "sku": "100614",
@@ -1308,9 +1308,9 @@
       "beanType": "Arabica",
       "cupSize": "Espresso",
       "strength": "Kraftig (9)",
-      "kaffekRating": 90,
+      "kaffekRating": 87,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 2
+      "kaffekReviewCount": 3
     },
     {
       "sku": "100609",
@@ -1325,9 +1325,9 @@
       "beanType": null,
       "cupSize": "Espresso",
       "strength": "Kraftig (11)",
-      "kaffekRating": 96,
+      "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 18
+      "kaffekReviewCount": 19
     },
     {
       "sku": "100615",
@@ -1461,9 +1461,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Kraftig (9)",
-      "kaffekRating": 96,
+      "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 139
+      "kaffekReviewCount": 141
     },
     {
       "sku": "100734",
@@ -1665,9 +1665,9 @@
       "beanType": "Koffeinfri",
       "cupSize": null,
       "strength": "Mild (3)",
-      "kaffekRating": 95,
+      "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 93
+      "kaffekReviewCount": 94
     },
     {
       "sku": "500056",
@@ -1684,7 +1684,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 157
+      "kaffekReviewCount": 158
     },
     {
       "sku": "100413",
@@ -1752,7 +1752,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 98,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 60
+      "kaffekReviewCount": 61
     },
     {
       "sku": "500064",
@@ -2075,7 +2075,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 30
+      "kaffekReviewCount": 31
     },
     {
       "sku": "100116",
@@ -2381,7 +2381,7 @@
       "strength": "Meget kraftig (9)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 19
+      "kaffekReviewCount": 20
     },
     {
       "sku": "100794",
@@ -2585,7 +2585,7 @@
       "strength": "Medium (8)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 102
+      "kaffekReviewCount": 103
     },
     {
       "sku": "102264",
@@ -2602,7 +2602,7 @@
       "strength": "Medium (7)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 180
+      "kaffekReviewCount": 181
     },
     {
       "sku": "100629",
@@ -2704,7 +2704,7 @@
       "strength": "Meget kraftig (9)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 56
+      "kaffekReviewCount": 58
     },
     {
       "sku": "100628",
@@ -2721,7 +2721,7 @@
       "strength": "Meget kraftig (9)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 23
+      "kaffekReviewCount": 24
     },
     {
       "sku": "100064",

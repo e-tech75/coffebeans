@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:14:50Z",
+  "generatedAt": "2026-12-30T10:08:00Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
   "count": 170,
   "beans": [
@@ -409,7 +409,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 310
+      "kaffekReviewCount": 311
     },
     {
       "sku": "601004",
@@ -1633,7 +1633,7 @@
       "strength": "Meget kraftig (9)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 289
+      "kaffekReviewCount": 290
     },
     {
       "sku": "500013",
@@ -1667,7 +1667,7 @@
       "strength": "Mild (3)",
       "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 96
+      "kaffekReviewCount": 97
     },
     {
       "sku": "500056",
@@ -1820,7 +1820,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1442
+      "kaffekReviewCount": 1443
     },
     {
       "sku": "500065",
@@ -1871,7 +1871,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 237
+      "kaffekReviewCount": 238
     },
     {
       "sku": "100728",

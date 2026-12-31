@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T10:08:00Z",
+  "generatedAt": "2026-12-31T10:01:33Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
-  "count": 170,
+  "count": 169,
   "beans": [
     {
       "sku": "100910",
@@ -256,7 +256,7 @@
       "strength": "Meget kraftig (9)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 54
+      "kaffekReviewCount": 55
     },
     {
       "sku": "100313",
@@ -373,9 +373,9 @@
       "beanType": "Rainforest alliance",
       "cupSize": null,
       "strength": "Medium (3)",
-      "kaffekRating": 90,
+      "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 4
+      "kaffekReviewCount": 5
     },
     {
       "sku": "100387",
@@ -409,7 +409,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 311
+      "kaffekReviewCount": 312
     },
     {
       "sku": "601004",
@@ -443,7 +443,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 146
+      "kaffekReviewCount": 147
     },
     {
       "sku": "601006",
@@ -494,7 +494,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 146
+      "kaffekReviewCount": 147
     },
     {
       "sku": "601003",
@@ -560,9 +560,9 @@
       "beanType": "Arabica",
       "cupSize": null,
       "strength": "Medium (9)",
-      "kaffekRating": 70,
+      "kaffekRating": 80,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 2
+      "kaffekReviewCount": 3
     },
     {
       "sku": "100821",
@@ -750,23 +750,6 @@
       "kaffekRating": null,
       "kaffekRatingBest": null,
       "kaffekReviewCount": null
-    },
-    {
-      "sku": "100972",
-      "gtin": "7350045068217",
-      "name": "Espresso House | Signature Brew - 500 g kaffebønner",
-      "brand": "Espresso House",
-      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-espresso-house-500g-signature-brew-1201.webp",
-      "description": "Brasiliansk kaffe med lang ettersmak500 g hele kaffebønnerMellombrentToner av sjokolade, nøtter og marsipanBønner fra fire utvalgte kaffeprodusenterSignature Brew fra Espresso House er en spesialkaffe fra Cerrado-regionen i Brasil, laget av bønner fra fire utvalgte kaffeprodusenter. Den byr på en fyldig smak med toner av sjokolade, nøtter og marsipan, etterfulgt av en lang og behagelig ettersmak. Mal bønnene rett før brygging for å få frem mest mulig av aromaen og smaken. Posen på 500 g passer perfekt for deg som vil nyte favorittkaffen din hjemme.",
-      "priceNok": 157,
-      "url": "https://kaffek.no/signature-brew-espresso-house-500g-kaffebonner.html",
-      "weightGrams": "500",
-      "beanType": null,
-      "cupSize": null,
-      "strength": "Medium (5)",
-      "kaffekRating": 60,
-      "kaffekRatingBest": 100,
-      "kaffekReviewCount": 2
     },
     {
       "sku": "100971",
@@ -1021,7 +1004,7 @@
       "strength": "Mild (4)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 263
+      "kaffekReviewCount": 266
     },
     {
       "sku": "507000",
@@ -1038,7 +1021,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 697
+      "kaffekReviewCount": 698
     },
     {
       "sku": "507001",
@@ -1055,7 +1038,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1259
+      "kaffekReviewCount": 1262
     },
     {
       "sku": "100806",
@@ -1072,7 +1055,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 90,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 82
+      "kaffekReviewCount": 83
     },
     {
       "sku": "507002",
@@ -1089,7 +1072,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 817
+      "kaffekReviewCount": 818
     },
     {
       "sku": "100807",
@@ -1106,7 +1089,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 62
+      "kaffekReviewCount": 63
     },
     {
       "sku": "507003",
@@ -1123,7 +1106,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 992
+      "kaffekReviewCount": 993
     },
     {
       "sku": "100808",
@@ -1174,7 +1157,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 89,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 239
+      "kaffekReviewCount": 240
     },
     {
       "sku": "507006",
@@ -2041,7 +2024,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 45
+      "kaffekReviewCount": 46
     },
     {
       "sku": "100114",
@@ -2432,7 +2415,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 89,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 61
+      "kaffekReviewCount": 62
     },
     {
       "sku": "509006",
@@ -2483,7 +2466,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 418
+      "kaffekReviewCount": 419
     },
     {
       "sku": "509004",
@@ -2568,7 +2551,7 @@
       "strength": "Meget kraftig (11)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 224
+      "kaffekReviewCount": 225
     },
     {
       "sku": "102263",
@@ -2585,7 +2568,7 @@
       "strength": "Medium (8)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 105
+      "kaffekReviewCount": 106
     },
     {
       "sku": "102264",
@@ -2636,7 +2619,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 92,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 17
+      "kaffekReviewCount": 18
     },
     {
       "sku": "601020",
@@ -2747,7 +2730,7 @@
       "brand": "illy",
       "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-illy-250g-classico-1201.webp",
       "description": "Illy Classic Roast er en eksklusiv espressoblanding av hele bønner. Bønnene er medium brente, hvilket gir en rund espresso, med en karakteristisk smak og en lekker crema.Smaken er en deilig blanding av sødme og syrlighet. Den inneholder smaksnyanser som frukt og blomster, blandet med sjokolade, karamell og honning.Inneholder 100% Arabica-bønner fra en av verdens mest gjenkjente kaffemerke, illy - her er det snakk om espressokaffe av ypperste kvalitet!",
-      "priceNok": 91,
+      "priceNok": 85,
       "url": "https://kaffek.no/classico-kaffebonner-250-g-illy.html",
       "weightGrams": "250",
       "beanType": "Arabica",
@@ -2755,7 +2738,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 244
+      "kaffekReviewCount": 245
     },
     {
       "sku": "605016",
@@ -2849,7 +2832,7 @@
       "brand": "illy",
       "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/b/cb-illy-250g-intenso-1201.webp",
       "description": "Med Illy Espresso Dark får du en eksklusiv espressoblanding av hele Arabica-bønner.Den mørke ristningen av bønnene gir en mild bitterhet blandet med en karakteristisk smak og lekker kaffekrem. Du vil oppleve deilige smaksnyanser som frukt og sjokolade.Velegnet til brygging av espresso, mokka, filterkaffe, og stempelkaffe.",
-      "priceNok": 95,
+      "priceNok": 85,
       "url": "https://kaffek.no/intenso-kaffebonner-250-g-illy.html",
       "weightGrams": "250",
       "beanType": "Arabica",

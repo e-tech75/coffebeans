@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T10:01:33Z",
+  "generatedAt": "2027-01-01T10:29:36Z",
   "source": "https://kaffek.no/kaffebonner/hele-kaffebonner.html",
-  "count": 169,
+  "count": 170,
   "beans": [
     {
       "sku": "100910",
@@ -594,9 +594,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Medium (9)",
-      "kaffekRating": 100,
+      "kaffekRating": 80,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1
+      "kaffekReviewCount": 2
     },
     {
       "sku": "102205",
@@ -630,7 +630,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 86,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 125
+      "kaffekReviewCount": 126
     },
     {
       "sku": "102206",
@@ -664,7 +664,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 137
+      "kaffekReviewCount": 138
     },
     {
       "sku": "100861",
@@ -750,6 +750,23 @@
       "kaffekRating": null,
       "kaffekRatingBest": null,
       "kaffekReviewCount": null
+    },
+    {
+      "sku": "100972",
+      "gtin": "7350045068217",
+      "name": "Espresso House | Signature Brew - 500 g kaffebønner",
+      "brand": "Espresso House",
+      "imageUrl": "https://kaffek.no/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/w/b/wbe-espresso-house-500g-signature-brew-1201.webp",
+      "description": "Brasiliansk kaffe med lang ettersmak500 g hele kaffebønnerMellombrentToner av sjokolade, nøtter og marsipanBønner fra fire utvalgte kaffeprodusenterSignature Brew fra Espresso House er en spesialkaffe fra Cerrado-regionen i Brasil, laget av bønner fra fire utvalgte kaffeprodusenter. Den byr på en fyldig smak med toner av sjokolade, nøtter og marsipan, etterfulgt av en lang og behagelig ettersmak. Mal bønnene rett før brygging for å få frem mest mulig av aromaen og smaken. Posen på 500 g passer perfekt for deg som vil nyte favorittkaffen din hjemme.",
+      "priceNok": 157,
+      "url": "https://kaffek.no/signature-brew-espresso-house-500g-kaffebonner.html",
+      "weightGrams": "500",
+      "beanType": null,
+      "cupSize": null,
+      "strength": "Medium (5)",
+      "kaffekRating": 60,
+      "kaffekRatingBest": 100,
+      "kaffekReviewCount": 2
     },
     {
       "sku": "100971",
@@ -1021,7 +1038,7 @@
       "strength": "Kraftig (7)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 698
+      "kaffekReviewCount": 699
     },
     {
       "sku": "507001",
@@ -1038,7 +1055,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 1262
+      "kaffekReviewCount": 1263
     },
     {
       "sku": "100806",
@@ -1055,7 +1072,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 90,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 83
+      "kaffekReviewCount": 85
     },
     {
       "sku": "507002",
@@ -1072,7 +1089,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 818
+      "kaffekReviewCount": 820
     },
     {
       "sku": "100807",
@@ -1089,7 +1106,7 @@
       "strength": "Kraftig (8)",
       "kaffekRating": 88,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 63
+      "kaffekReviewCount": 64
     },
     {
       "sku": "507003",
@@ -1104,9 +1121,9 @@
       "beanType": "Arabica/Robusta",
       "cupSize": null,
       "strength": "Meget kraftig (10)",
-      "kaffekRating": 93,
+      "kaffekRating": 94,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 993
+      "kaffekReviewCount": 995
     },
     {
       "sku": "100808",
@@ -1123,7 +1140,7 @@
       "strength": "Meget kraftig (10)",
       "kaffekRating": 85,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 108
+      "kaffekReviewCount": 111
     },
     {
       "sku": "100254",
@@ -1140,7 +1157,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 89,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 67
+      "kaffekReviewCount": 68
     },
     {
       "sku": "507004",
@@ -1327,7 +1344,7 @@
       "strength": "Kraftig (11)",
       "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 9
+      "kaffekReviewCount": 10
     },
     {
       "sku": "100616",
@@ -1854,7 +1871,7 @@
       "strength": "Medium (5)",
       "kaffekRating": 97,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 238
+      "kaffekReviewCount": 239
     },
     {
       "sku": "100728",
@@ -2058,7 +2075,7 @@
       "strength": "Medium (3)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 31
+      "kaffekReviewCount": 32
     },
     {
       "sku": "100116",
@@ -2466,7 +2483,7 @@
       "strength": "Kraftig (4)",
       "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 419
+      "kaffekReviewCount": 420
     },
     {
       "sku": "509004",
@@ -2534,7 +2551,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 96,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 145
+      "kaffekReviewCount": 146
     },
     {
       "sku": "102265",
@@ -2602,7 +2619,7 @@
       "strength": "Medium (6)",
       "kaffekRating": 95,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 15
+      "kaffekReviewCount": 16
     },
     {
       "sku": "601026",
@@ -2651,9 +2668,9 @@
       "beanType": "Økologiske, Fairtrade, Arabica",
       "cupSize": null,
       "strength": "Kraftig (8)",
-      "kaffekRating": 90,
+      "kaffekRating": 91,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 33
+      "kaffekReviewCount": 34
     },
     {
       "sku": "100630",
@@ -2857,7 +2874,7 @@
       "strength": "Kraftig (5)",
       "kaffekRating": 93,
       "kaffekRatingBest": 100,
-      "kaffekReviewCount": 58
+      "kaffekReviewCount": 60
     },
     {
       "sku": "100363",
